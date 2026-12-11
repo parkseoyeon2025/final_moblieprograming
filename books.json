@@ -6,7 +6,7 @@
     "year": 1943,
     "genre": "소설",
     "summary": "사막에 불시착한 조종사가 작은 별에서 온 왕자를 만나 나누는 이야기.",
-    "imageUrl": "https://raw.githubusercontent.com/아이디/저장소이름/main/covers/1.jpg"
+    "imageUrl": "https://raw.github.com/parkseoyeon2025/final_moblieprograming/main/covers/1.jpg"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "year": 1919,
     "genre": "소설",
     "summary": "소년 싱클레어가 데미안을 만나 자기 자신을 찾아가는 성장 이야기.",
-    "imageUrl": "https://raw.githubusercontent.com/아이디/저장소이름/main/covers/2.jpg"
+    "imageUrl": "https://raw.github.com/parkseoyeon2025/final_moblieprograming/main/covers/2.jpg"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "year": 2017,
     "genre": "소설",
     "summary": "감정을 잘 느끼지 못하는 소년이 사람들과 부딪히며 변해 가는 이야기.",
-    "imageUrl": "https://raw.githubusercontent.com/아이디/저장소이름/main/covers/3.jpg"
+    "imageUrl": "https://raw.github.com/parkseoyeon2025/final_moblieprograming/main/covers/3.jpg"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "year": 2021,
     "genre": "소설",
     "summary": "서울역 노숙인이던 독고가 편의점 야간 알바를 하며 이웃들과 얽히는 이야기.",
-    "imageUrl": "https://raw.githubusercontent.com/아이디/저장소이름/main/covers/4.jpg"
+    "imageUrl": "https://raw.github.com/parkseoyeon2025/final_moblieprograming/main/covers/4.jpg"
   },
   {
     "id": 5,
@@ -42,6 +42,6 @@
     "year": 2011,
     "genre": "인문",
     "summary": "인류가 어떻게 지구의 지배자가 되었는지 역사를 따라가는 책.",
-    "imageUrl": "https://raw.githubusercontent.com/아이디/저장소이름/main/covers/5.jpg"
+    "imageUrl": "https://raw.github.com/parkseoyeon2025/final_moblieprograming/main/covers/5.jpg"
   }
 ]
